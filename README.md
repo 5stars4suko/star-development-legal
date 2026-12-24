@@ -1,0 +1,2 @@
+# Star Development Legal
+Draft policies: review actual data collection, providers, retention periods, deletion process, operator identity, support access and billing/refund terms before publishing. Add an effective date once approved. These are not legal advice. Upload the HTML and CSS files to the root of a public GitHub repository. In Settings > Pages choose Deploy from a branch, main, / (root). Use the resulting Pages URL followed by /terms.html or /privacy.html.
